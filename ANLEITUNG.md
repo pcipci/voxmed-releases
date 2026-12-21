@@ -1,5 +1,7 @@
 # VoxMed – Bedienungsanleitung
 
+**Deutsch** · [English](MANUAL.md)
+
 [Zurück zur Startseite und zum Download](README.md)
 
 **Inhalt**
@@ -23,7 +25,7 @@
 
 ## Erste Schritte
 
-<img src="bilder/erste-schritte.png" width="240" align="right" alt="Startseite mit der Karte Erste Schritte">
+<img src="bilder/de/erste-schritte.png" width="240" align="right" alt="Startseite mit der Karte Erste Schritte">
 
 Nach dem Installieren zeigt die Startseite die Karte **Erste Schritte**. Diktieren geht sofort, der Rest kann warten:
 
@@ -34,9 +36,18 @@ Nach dem Installieren zeigt die Startseite die Karte **Erste Schritte**. Diktier
 
 Bei der ersten Aufnahme fragt Android nach dem Mikrofon. Ohne diese Berechtigung kann die App nicht aufnehmen.
 
+**Einstellungen:** Alles Weitere finden Sie später im Reiter *Einstellungen*, sortiert nach Gruppen. Unter jeder Gruppe steht,
+was gerade eingestellt ist.
+
+<br clear="all">
+
+<img src="bilder/de/einstellungen.png" width="240" alt="Reiter Einstellungen">
+
 <br clear="all">
 
 ## Diktieren
+
+<img src="bilder/de/neues-diktat.png" width="240" align="right" alt="Blatt Neues Diktat mit Name und Geburtsdatum">
 
 Tippen Sie in der Liste auf den **roten Mikrofonknopf** (*Neues Diktat*). Zuerst fragt die App nach Name, Geburtsdatum und
 Eilig. Möchten Sie lieber sofort losdiktieren und die Angaben später ergänzen, schalten Sie
@@ -44,9 +55,11 @@ Eilig. Möchten Sie lieber sofort losdiktieren und die Angaben später ergänzen
 
 Zwischen den beiden Ansichten wechseln Sie jederzeit im Diktat über **⋮ → Einfache Ansicht**.
 
+<br clear="all">
+
 ### Einfache Ansicht
 
-<img src="bilder/einfach.png" width="240" align="right" alt="Einfache Ansicht">
+<img src="bilder/de/einfach.png" width="240" align="right" alt="Einfache Ansicht">
 
 - **Roter Knopf:** aufnehmen, nochmals tippen hält an. Neues wird immer am Ende angehängt.
 - **Blauer Knopf:** abspielen. Die Pfeile links und rechts springen 5 Sekunden zurück und vor.
@@ -56,7 +69,7 @@ Zwischen den beiden Ansichten wechseln Sie jederzeit im Diktat über **⋮ → E
 
 ### Profi-Ansicht
 
-<img src="bilder/profi.png" width="240" align="right" alt="Profi-Ansicht mit Wellenform">
+<img src="bilder/de/profi.png" width="240" align="right" alt="Profi-Ansicht mit Wellenform">
 
 - **Wellenform:** wischen zum Spulen, mit zwei Fingern zoomen, doppelt tippen vergrößert und verkleinert.
 - **Aufnahmeart** (erster Knopf unter der Wellenform):
@@ -72,7 +85,18 @@ Zwischen den beiden Ansichten wechseln Sie jederzeit im Diktat über **⋮ → E
 
 <br clear="all">
 
+### Aufnahmeart, Schneiden und Satzliste
+
+| Aufnahmeart wählen | Bereich ausschneiden | Satzliste mit Merkern |
+| :---: | :---: | :---: |
+| <img src="bilder/de/aufnahmeart.png" width="240" alt="Menü der Aufnahmearten"> | <img src="bilder/de/schneiden.png" width="240" alt="Markierter Bereich in der Wellenform"> | <img src="bilder/de/satzliste.png" width="240" alt="Satzliste"> |
+
+So schneiden Sie eine Stelle heraus: Schere antippen. In der schwarzen Leiste setzen die ersten beiden Knöpfe Anfang und Ende an der
+aktuellen Stelle, der dritte markiert bis zum Schluss, das Ohr spielt den Bereich ab. *Schneiden* entfernt ihn. Mit *Rückgängig* kommt die Stelle zurück.
+
 ### Gut zu wissen
+
+<img src="bilder/de/aufnahme-bedienung.png" width="240" align="right" alt="Einstellungen Aufnahme und Bedienung">
 
 - Die Aufnahme läuft bei dunklem Bildschirm weiter. Ein Anruf unterbricht sie, das Gesprochene bleibt erhalten.
 - Die App warnt, wenn Sie zu laut oder sehr leise sprechen.
@@ -82,9 +106,11 @@ Zwischen den beiden Ansichten wechseln Sie jederzeit im Diktat über **⋮ → E
 - Unter *Einstellungen → Aufnahme & Bedienung* gibt es außerdem: Knopf gedrückt halten zum Aufnehmen, automatisch anhalten
   nach Stille, sprachaktivierte Aufnahme, Taste am Headset, Signalton und Vibration.
 
+<br clear="all">
+
 ## Angaben zum Diktat
 
-<img src="bilder/angaben.png" width="240" align="right" alt="Aufgeklappte Angaben im Diktat">
+<img src="bilder/de/angaben.png" width="240" align="right" alt="Aufgeklappte Angaben im Diktat">
 
 Tippen Sie im Diktat oben auf den **Namen**. Es klappen die Angaben auf, *Bearbeiten* ändert sie.
 
@@ -98,16 +124,22 @@ Tippen Sie im Diktat oben auf den **Namen**. Es klappen die Angaben auf, *Bearbe
 
 ## Die Diktatliste
 
+<img src="bilder/de/liste.png" width="240" align="right" alt="Diktatliste">
+
 - **Tippen** öffnet ein Diktat, **▶** spielt es direkt in der Liste ab.
 - **Nach links wischen:** in den Papierkorb. **Nach rechts wischen:** als erledigt markieren.
 - **Lange drücken** wählt mehrere Diktate aus. Unten erscheinen dann die Aktionen, z. B. *Senden*, *Erledigt*, *Papierkorb*.
 - Oben suchen Sie nach Patient oder Nummer. Die Filter zeigen z. B. nur offene oder zugestellte Diktate.
+
+<br clear="all">
 
 ## Versandziel einrichten
 
 *Einstellungen → Versandziele → Ziel hinzufügen.* Mehrere Ziele sind möglich, die App fragt dann beim Senden.
 
 ### Praxis-Server (SFTP, FTPS, FTP)
+
+<img src="bilder/de/ziel.png" width="240" align="right" alt="Versandziel bearbeiten">
 
 1. Verbindungsart, Server, Zielordner, Benutzername und Passwort eintragen. Die Daten kennt Ihre IT oder das Schreibbüro.
 2. **Verbindung testen**, dann *Speichern*.
@@ -120,7 +152,11 @@ Auf dem Server landen je Diktat vier Dateien mit gleichem Namen: die Aufnahme (M
 Den Dateinamen stellen Sie pro Ziel aus Bausteinen zusammen. Im Standard enthält er **keine Patientendaten**. Bausteine wie
 Nachname oder Geburtsdatum sieht jeder, der in den Ordner schauen kann.
 
+<br clear="all">
+
 ### E-Mail
+
+<img src="bilder/de/ziel-email.png" width="240" align="right" alt="E-Mail-Ziel bearbeiten">
 
 1. Empfänger eintragen und wählen, was gesendet wird: *Text*, *Audio* oder *Beides*.
 2. Versandweg wählen: **Mail-App** (keine Einrichtung, Sie tippen dort selbst auf Senden) oder **Direkt (SMTP)**. Bei Gmail und
@@ -134,7 +170,11 @@ Teilen Sie es dem Empfänger auf einem anderen Weg mit, zum Beispiel am Telefon.
 Es gibt «Text», «Patient», «Nachname», «Vorname», «Geburtsdatum», «Datum», «Uhrzeit», «Dauer», «Ärztin», «Ärztin kurz»,
 «Fachgebiet», «Praxis», «Nummer» und «Bemerkung». Statt «Text» geht auch {Text}.
 
+<br clear="all">
+
 ## Senden
+
+<img src="bilder/de/senden.png" width="240" align="right" alt="Blatt Senden mit Prüfliste">
 
 Tippen Sie im Diktat auf den **Senden-Knopf** oder in der Liste auf *Senden*. Fehlt eine Angabe, zeigt die App, welche.
 
@@ -145,15 +185,21 @@ Tippen Sie im Diktat auf den **Senden-Knopf** oder in der Liste auf *Senden*. Fe
   Eilige Diktate lassen sich trotzdem sofort über Mobilfunk senden.
 - **Erkannten Text senden:** im Diktat auf den Text umschalten und dort *Text senden*. Dafür braucht es ein E-Mail-Ziel.
 
+<br clear="all">
+
 ## Texterkennung
 
-<img src="bilder/spracherkennung.png" width="240" align="right" alt="Einstellungen der Spracherkennung">
+<img src="bilder/de/spracherkennung.png" width="240" align="right" alt="Einstellungen der Spracherkennung">
 
 Die Texterkennung läuft vollständig auf dem Telefon und ist **noch in Erprobung**. Erkannter Text kann Fehler enthalten,
 auch bei Medikamenten, Dosierungen und Verneinungen. **Lesen Sie ihn vor dem Verwenden gegen die Aufnahme.**
 
 **Einschalten:** *Einstellungen → Spracherkennung*, dann unter *Modelle* eines laden (einmalig, im WLAN). Das empfohlene
 ist markiert. Größere Modelle erkennen meist genauer, brauchen aber länger. Antippen macht ein geladenes Modell zum Standard.
+
+| Modelle | Erkannter Text im Diktat |
+| :---: | :---: |
+| <img src="bilder/de/modelle.png" width="240" alt="Liste der Sprachmodelle"> | <img src="bilder/de/text.png" width="240" alt="Erkannter Text"> |
 
 **Benutzen:**
 
@@ -168,7 +214,7 @@ Die Erkennung läuft im Hintergrund weiter. *Stoppen* behält das bisher Erkannt
 
 ## Text prüfen und korrigieren
 
-<img src="bilder/pruefen.png" width="240" align="right" alt="Korrekturkarte mit Vorschlägen">
+<img src="bilder/de/pruefen.png" width="240" align="right" alt="Korrekturkarte mit Vorschlägen">
 
 Korrigieren geht in der **Profi-Ansicht**; in der einfachen Ansicht ist der Text nur zum Lesen.
 
@@ -185,6 +231,8 @@ Eigene Korrekturen bleiben als Fassung erhalten, auch wenn Sie mit einem anderen
 
 ## Wörter und Regeln
 
+<img src="bilder/de/woerter.png" width="240" align="right" alt="Wörter und Regeln">
+
 Zu finden unter *Einstellungen → Spracherkennung → Wörter* oder im Diktat über ⋮.
 
 - **Wortliste:** Medikamente, Fachbegriffe und Namen, die oft falsch erkannt werden. Sie hilft nur den Whisper-Modellen
@@ -194,7 +242,11 @@ Zu finden unter *Einstellungen → Spracherkennung → Wörter* oder im Diktat �
   durch Antippen ausschließen.
 - **Exportieren / Importieren** für ein zweites Telefon oder eine Kollegin, mit Passwort geschützt.
 
+<br clear="all">
+
 ## Zweites Gerät und Übergabe
+
+<img src="bilder/de/zusatzfunktionen.png" width="240" align="right" alt="Zusatzfunktionen">
 
 Beides ist anfangs aus und wird unter *Einstellungen → Zusatzfunktionen* eingeschaltet.
 
@@ -209,9 +261,11 @@ Beides ist anfangs aus und wird unter *Einstellungen → Zusatzfunktionen* einge
 andere Person öffnet *Diktate übernehmen* und scannt den Code. Alternativ geht eine Datei mit Kennwort.
 Bei der Übergabe gehen auch die Patientenangaben mit, wenn Sie sie nicht abwählen.
 
+<br clear="all">
+
 ## Übersicht, Verlauf, Protokoll
 
-<img src="bilder/uebersicht.png" width="240" align="right" alt="Übersicht">
+<img src="bilder/de/uebersicht.png" width="240" align="right" alt="Übersicht">
 
 - **Übersicht:** Zahl der Diktate und Minuten, was noch offen ist, wie lange die Zustellung im Schnitt dauert.
 - **Verlauf** (unten auf der Seite *Übersicht*): Zeitleiste je Diktat mit den Zeitpunkten für diktiert, gesendet, zugestellt und erledigt.
@@ -230,6 +284,8 @@ als 30 Tage sind. Angaben und Zustellnachweis bleiben dabei erhalten.
 
 ## Sicherheit und Datenschutz
 
+<img src="bilder/de/sicherheit.png" width="240" align="right" alt="Einstellungen Sicherheit und Info">
+
 - Aufnahmen, Angaben und Zugangsdaten sind auf dem Telefon mit AES-256 verschlüsselt.
 - Die App sperrt sich im Hintergrund nach 5 Minuten (einstellbar). Entsperrt wird wie beim Telefon, z. B. per Fingerabdruck oder PIN.
 - Bildschirmfotos sind im Standard gesperrt, die Vorschau im App-Wechsler bleibt leer.
@@ -238,6 +294,8 @@ als 30 Tage sind. Angaben und Zustellnachweis bleiben dabei erhalten.
 - Von selbst ruft die App nur kleine Dateien ab, um nach Updates, Sprachmodellen und Wörterbüchern zu sehen. Daten von Ihnen
   werden dabei nicht gesendet. Die Update-Suche lässt sich auf *Nur von Hand* stellen.
 - Ob und mit wem Sie Patientendaten austauschen dürfen, etwa mit einem externen Schreibbüro, klären Sie bitte für Ihre Praxis.
+
+<br clear="all">
 
 ## Wenn etwas nicht klappt
 

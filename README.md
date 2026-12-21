@@ -1,5 +1,7 @@
 # VoxMed – Diktier-App für Ärztinnen und Ärzte
 
+**Deutsch** · [English](README.en.md)
+
 Android-App zum Diktieren von Arztbriefen und Befunden: aufnehmen, bearbeiten und nachweisbar an die Schreibkraft
 senden. Auf Wunsch wandelt sie das Diktat **direkt auf dem Telefon** in Text um. Keine Cloud, keine Analyse-Dienste,
 keine Werbung.
@@ -9,7 +11,7 @@ keine Werbung.
 
 | Einfache Ansicht | Profi-Ansicht | Text prüfen | Übersicht |
 | :---: | :---: | :---: | :---: |
-| <img src="bilder/einfach.png" width="200" alt="Einfache Ansicht mit großem Aufnahmeknopf"> | <img src="bilder/profi.png" width="200" alt="Profi-Ansicht mit Wellenform"> | <img src="bilder/pruefen.png" width="200" alt="Korrekturkarte mit Vorschlägen"> | <img src="bilder/uebersicht.png" width="200" alt="Übersicht mit Kacheln und Diagramm"> |
+| <img src="bilder/de/einfach.png" width="200" alt="Einfache Ansicht mit großem Aufnahmeknopf"> | <img src="bilder/de/profi.png" width="200" alt="Profi-Ansicht mit Wellenform"> | <img src="bilder/de/text.png" width="200" alt="Erkannter Text zum Prüfen"> | <img src="bilder/de/uebersicht.png" width="200" alt="Übersicht mit Kacheln und Diagramm"> |
 
 <sub>Alle Namen und Daten in den Bildern sind erfunden.</sub>
 
@@ -21,6 +23,8 @@ keine Werbung.
 
 **Voraussetzungen:** Android 8.0 oder neuer. Die Texterkennung braucht ein Telefon mit 64-Bit-Prozessor und je nach
 Sprachmodell etwa 80 bis 900 MB freien Speicher.
+
+Die App gibt es auf Deutsch und Englisch. Sie richtet sich nach der Sprache des Telefons, umstellen geht in den Einstellungen.
 
 ## Aktualisieren
 
