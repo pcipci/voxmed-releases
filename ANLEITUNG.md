@@ -248,6 +248,13 @@ Zu finden unter *Einstellungen → Spracherkennung → Wörter* oder im Diktat �
 
 <br clear="all">
 
+### Bausteine
+
+Texte, die sich wiederholen, legen Sie unter *Einstellungen → Bausteine* einmal an, zum Beispiel mit dem Namen „Epilepsie“.
+Beim Diktieren sagen Sie: **„Bitte Baustein Epilepsie einbauen.“** Beim Kopieren und in der Word-Datei steht an dieser Stelle der
+hinterlegte Text. Platzhalter wie «Patient» oder «Geburtsdatum» füllt die App aus den Angaben, eigene wie «Dosierung» bleiben zum
+Ergänzen stehen. Kennt die App einen Namen nicht, bleibt der gesprochene Satz stehen.
+
 ## Zweites Gerät und Übergabe
 
 <img src="bilder/de/zusatzfunktionen.png" width="240" align="right" alt="Zusatzfunktionen">

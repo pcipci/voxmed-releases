@@ -251,6 +251,13 @@ Found under *Settings → Speech recognition → Words* or in the dictation via 
 
 <br clear="all">
 
+### Text blocks
+
+Save recurring text once under *Settings → Text blocks*, for example with the name “Epilepsie”. While dictating in German, say
+**“Bitte Baustein Epilepsie einbauen.”** When you copy the text and in the Word file, the saved text appears at that spot.
+The app fills placeholders such as «Patient» or «Geburtsdatum» from the details; your own, such as «Dosierung», stay visible for
+you to complete. If the app does not know a name, the spoken sentence stays as it is.
+
 ## Second device and handover
 
 <img src="bilder/en/zusatzfunktionen.png" width="240" align="right" alt="Extras">
