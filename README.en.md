@@ -33,7 +33,7 @@ installation yourself. All dictations are kept.
 ## What the app can do
 
 - **Dictate** with one large button, or in the pro view with waveform, insert, overwrite, cut and markers
-- **Send** to the practice server (SFTP, FTPS, FTP) or by email, with a queue and automatic retries
+- **Send** to the practice server (SFTP, FTPS, FTP, WebDAV) or by email, with a queue and automatic retries
 - **Text recognition on the device**, German and English, with your own word list (still being tested)
 - **Check the text** with dictionaries and suggestions, and send it as a password-protected Word file
 - Use a **second phone** for text recognition and **hand over** dictations to colleagues

@@ -146,6 +146,10 @@ Tippen Sie im Diktat oben auf den **Namen**. Es klappen die Angaben auf, *Bearbe
 
 Nehmen Sie möglichst **SFTP** oder **FTPS**. Einfaches FTP überträgt Passwort und Diktate unverschlüsselt.
 
+**WebDAV** passt für Nextcloud, ein NAS oder Webspace. Tragen Sie die vollständige Adresse mit Ordner ein; der Ordner muss
+schon bestehen und die Adresse mit `https://` beginnen. Bei Zwei-Faktor-Anmeldung brauchen Sie ein App-Passwort. Hat Ihr NAS
+ein eigenes Zertifikat, zeigt die App beim Testen dessen Fingerabdruck. Bestätigen Sie ihn nur, wenn er mit dem am NAS übereinstimmt.
+
 Auf dem Server landen je Diktat vier Dateien mit gleichem Namen: die Aufnahme (MP3 oder WAV), die Angaben als lesbare
 `.txt` und als `.json` für Programme, zuletzt eine Prüfsumme (`.sha256`). Liegt die Prüfsumme da, ist das Diktat vollständig.
 

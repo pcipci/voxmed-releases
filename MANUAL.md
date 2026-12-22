@@ -147,6 +147,10 @@ Tap the **name** at the top of the dictation. The details unfold, and *Edit* cha
 
 Use **SFTP** or **FTPS** if you can. Plain FTP transmits the password and dictations unencrypted.
 
+**WebDAV** suits Nextcloud, a NAS or web space. Enter the full address including the folder; the folder must already exist and
+the address must start with `https://`. With two-factor sign-in you need an app password. If your NAS uses its own certificate,
+the app shows its fingerprint during the test. Confirm it only if it matches the one shown on the NAS.
+
 For each dictation, four files with the same name arrive on the server: the recording (MP3 or WAV), the details as a readable
 `.txt` and as `.json` for software, and finally a checksum (`.sha256`). Once the checksum is there, the dictation is complete.
 The accompanying files are always in German.

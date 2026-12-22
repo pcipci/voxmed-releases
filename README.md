@@ -35,7 +35,7 @@ die Installation bestätigen Sie selbst. Alle Diktate bleiben erhalten. Von Hand
 ## Was die App kann
 
 - **Diktieren** mit einem großen Knopf oder in der Profi-Ansicht mit Wellenform, Einfügen, Überschreiben, Schneiden und Merkern
-- **Senden** an den Praxis-Server (SFTP, FTPS, FTP) oder per E-Mail, mit Warteschlange und automatischer Wiederholung
+- **Senden** an den Praxis-Server (SFTP, FTPS, FTP, WebDAV) oder per E-Mail, mit Warteschlange und automatischer Wiederholung
 - **Texterkennung auf dem Gerät**, Deutsch und Englisch, mit eigener Wortliste und Fachgebieten (in Erprobung)
 - **Text prüfen** mit Wörterbüchern und Vorschlägen, Versand als Word-Datei mit Kennwort
 - **Zweites Telefon** für die Texterkennung und **Übergabe** an Kolleginnen und Kollegen
