@@ -7,7 +7,7 @@ senden. Auf Wunsch wandelt sie das Diktat **direkt auf dem Telefon** in Text um.
 keine Werbung.
 
 **[⬇ VoxMed herunterladen (APK)](https://github.com/pcipci/voxmed-releases/releases/download/neueste/VoxMed.apk)**
-· **[Bedienungsanleitung](ANLEITUNG.md)**
+· **[Bedienungsanleitung](ANLEITUNG.md)** · [Anleitung für Windows](ANLEITUNG-PC.md)
 
 | Einfache Ansicht | Profi-Ansicht | Text prüfen | Übersicht |
 | :---: | :---: | :---: | :---: |
@@ -38,6 +38,8 @@ die Installation bestätigen Sie selbst. Alle Diktate bleiben erhalten. Von Hand
 - **Senden** an den Praxis-Server (SFTP, FTPS, FTP, WebDAV) oder per E-Mail, mit Warteschlange und automatischer Wiederholung
 - **Texterkennung auf dem Gerät**, Deutsch und Englisch, mit eigener Wortliste und Fachgebieten (in Erprobung)
 - **Text prüfen** mit Wörterbüchern und Vorschlägen, Versand als Word-Datei mit Kennwort
+- **Bausteine und Sprachbefehle**: „Bitte Baustein Epilepsie einbauen“, „Neuer Absatz“, frei einstellbar (Sprachbefehle ab der nächsten Version)
+- **Am PC weiterarbeiten** mit VoxMed für Windows, im eigenen WLAN abgeglichen (in Erprobung, noch nicht zum Herunterladen)
 - **Zweites Telefon** für die Texterkennung und **Übergabe** an Kolleginnen und Kollegen
 - **Übersicht, Verlauf und Protokoll**: was wurde wann gesendet und zugestellt
 

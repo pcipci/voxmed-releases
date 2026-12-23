@@ -15,11 +15,12 @@
 7. [Texterkennung](#texterkennung)
 8. [Text prüfen und korrigieren](#text-prüfen-und-korrigieren)
 9. [Wörter und Regeln](#wörter-und-regeln)
-10. [Zweites Gerät und Übergabe](#zweites-gerät-und-übergabe)
-11. [Übersicht, Verlauf, Protokoll](#übersicht-verlauf-protokoll)
-12. [Papierkorb und Speicher](#papierkorb-und-speicher)
-13. [Sicherheit und Datenschutz](#sicherheit-und-datenschutz)
-14. [Wenn etwas nicht klappt](#wenn-etwas-nicht-klappt)
+10. [Mit dem PC verbinden](#mit-dem-pc-verbinden)
+11. [Zweites Gerät und Übergabe](#zweites-gerät-und-übergabe)
+12. [Übersicht, Verlauf, Protokoll](#übersicht-verlauf-protokoll)
+13. [Papierkorb und Speicher](#papierkorb-und-speicher)
+14. [Sicherheit und Datenschutz](#sicherheit-und-datenschutz)
+15. [Wenn etwas nicht klappt](#wenn-etwas-nicht-klappt)
 
 <sub>Alle Namen und Daten in den Bildern sind erfunden. Je nach Version und Telefon kann die App etwas anders aussehen.</sub>
 
@@ -255,6 +256,38 @@ Beim Diktieren sagen Sie: **„Bitte Baustein Epilepsie einbauen.“** Beim Kopi
 hinterlegte Text. Platzhalter wie «Patient» oder «Geburtsdatum» füllt die App aus den Angaben, eigene wie «Dosierung» bleiben zum
 Ergänzen stehen. Kennt die App einen Namen nicht, bleibt der gesprochene Satz stehen.
 
+### Sprachbefehle
+
+*Ab der nächsten Version (nach 0.2.154).*
+
+Unter *Einstellungen → Sprachbefehle* steht, welche gesprochenen Wortfolgen etwas auslösen. Vorgeschlagen sind:
+
+| Sie sagen | Es geschieht |
+| :--- | :--- |
+| „Neuer Absatz“, „Neue Zeile“ | Ein Absatz oder eine Zeile beginnt |
+| „Überschrift Befund.“ | „Befund“ wird eine eigene, fette Zeile |
+| „Klammer auf“, „Klammer zu“ | ( und ) |
+| „Streich das.“ | Der Satz davor entfällt |
+| „Stelle markieren“ | Dort steht «prüfen» |
+
+Jeden Befehl können Sie ändern, abschalten oder entfernen. Eigene Befehle setzen auch einen festen Text oder einen Baustein ein.
+Die Befehle wirken beim Kopieren und in der Word-Datei. In der Textansicht sind sie farbig, und was gestrichen wird, ist
+durchgestrichen. Die Aufnahme bleibt immer vollständig.
+
+## Mit dem PC verbinden
+
+Mit VoxMed für Windows (noch in Erprobung) sind Diktate, Texte und Korrekturen auf Telefon und PC gleich. Bausteine, Sprachbefehle, Wörter
+und Profil gelten dann für beide. Ohne PC ändert sich am Telefon nichts.
+
+1. Am PC den QR-Code anzeigen, siehe [Anleitung für Windows](ANLEITUNG-PC.md#telefon-verbinden).
+2. Am Telefon *Einstellungen → Mit PC verbinden* öffnen und *QR-Code scannen*.
+
+Das läuft im selben WLAN, verschlüsselt und nur mit diesem PC. Das Telefon arbeitet auch allein weiter und holt später alles nach. Ein
+kleines PC-Zeichen in der Liste zeigt, ob ein Diktat dort schon auf demselben Stand ist. **Papierkorb und endgültiges Löschen wirken auf
+allen verbundenen Geräten.** Geben Sie nur Speicherplatz frei, bleibt die Aufnahme am PC.
+
+*Verbindung trennen* beendet den Abgleich, beide Geräte behalten, was sie haben.
+
 ## Zweites Gerät und Übergabe
 
 <img src="bilder/de/zusatzfunktionen.png" width="240" align="right" alt="Zusatzfunktionen">
@@ -304,6 +337,7 @@ als 30 Tage sind. Angaben und Zustellnachweis bleiben dabei erhalten.
   gesendete Diktate weg.** Senden Sie deshalb zeitnah.
 - Von selbst ruft die App nur kleine Dateien ab, um nach Updates, Sprachmodellen und Wörterbüchern zu sehen. Daten von Ihnen
   werden dabei nicht gesendet. Die Update-Suche lässt sich auf *Nur von Hand* stellen.
+- Haben Sie einen PC verbunden, gehen auch Patientennamen und Angaben dorthin, verschlüsselt.
 - Ob und mit wem Sie Patientendaten austauschen dürfen, etwa mit einem externen Schreibbüro, klären Sie bitte für Ihre Praxis.
 
 <br clear="all">
@@ -318,6 +352,7 @@ als 30 Tage sind. Angaben und Zustellnachweis bleiben dabei erhalten.
 | Empfänger kann die Word- oder ZIP-Datei nicht öffnen | Das Kennwort steht im E-Mail-Ziel. Für das ZIP braucht es unter Windows meist 7-Zip. |
 | Kein Umschalter für den Text im Diktat | *Einstellungen → Spracherkennung* einschalten. |
 | Texterkennung ist sehr langsam | Kleineres oder als schneller angegebenes Modell wählen, oder ein [zweites Gerät](#zweites-gerät-und-übergabe) nutzen. |
+| Diktate kommen nicht am PC an | Beide im selben WLAN, VoxMed am PC geöffnet? Den Stand zeigt *Einstellungen → Mit PC verbinden*. |
 | Modell lädt nicht | Modelle laden nur im WLAN. Schlägt es fehl, erklärt ein Fenster den Grund. |
 | Text fehlt am Ende | Nach der Erkennung wurde weiter aufgenommen: mit ✨ ergänzen. |
 | Update lässt sich nicht installieren | In den Android-Einstellungen für VoxMed „Unbekannte Apps installieren“ erlauben. |

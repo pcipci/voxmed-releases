@@ -15,11 +15,12 @@
 7. [Text recognition](#text-recognition)
 8. [Checking and correcting text](#checking-and-correcting-text)
 9. [Words and rules](#words-and-rules)
-10. [Second device and handover](#second-device-and-handover)
-11. [Overview, history, log](#overview-history-log)
-12. [Trash and storage](#trash-and-storage)
-13. [Security and privacy](#security-and-privacy)
-14. [Troubleshooting](#troubleshooting)
+10. [Connect to the PC](#connect-to-the-pc)
+11. [Second device and handover](#second-device-and-handover)
+12. [Overview, history, log](#overview-history-log)
+13. [Trash and storage](#trash-and-storage)
+14. [Security and privacy](#security-and-privacy)
+15. [Troubleshooting](#troubleshooting)
 
 <sub>All names and data in the pictures are made up. Depending on the version and phone, the app may look slightly different.</sub>
 
@@ -258,6 +259,38 @@ Save recurring text once under *Settings → Text blocks*, for example with the 
 The app fills placeholders such as «Patient» or «Geburtsdatum» from the details; your own, such as «Dosierung», stay visible for
 you to complete. If the app does not know a name, the spoken sentence stays as it is.
 
+### Voice commands
+
+*From the next version on (after 0.2.154).*
+
+*Settings → Voice commands* lists which spoken phrases trigger something. These are suggested (dictation is in German):
+
+| You say | What happens |
+| :--- | :--- |
+| “Neuer Absatz”, “Neue Zeile” | A new paragraph or line starts |
+| “Überschrift Befund.” | “Befund” becomes a bold line of its own |
+| “Klammer auf”, “Klammer zu” | ( and ) |
+| “Streich das.” | The sentence before it is dropped |
+| “Stelle markieren” | «prüfen» appears there |
+
+You can edit, switch off or remove every command. Your own commands can also insert a fixed text or a text block. Commands take
+effect when copying and in the Word file. In the text view they are coloured, and dropped text is struck through. The recording
+always stays complete.
+
+## Connect to the PC
+
+With VoxMed for Windows (still being tested), dictations, texts and corrections are the same on phone and PC. Text blocks, voice commands,
+words and the profile then apply to both. Without a PC nothing changes on the phone.
+
+1. Show the QR code on the PC, see the [Windows manual](MANUAL-PC.md#connect-the-phone).
+2. On the phone, open *Settings → Connect to PC* and tap *Scan QR code*.
+
+This works on the same Wi-Fi, encrypted and only with this PC. The phone also keeps working on its own and catches up later. A small PC symbol
+in the list shows whether a dictation is up to date there. **The trash and permanent deletion apply to all connected devices.** If you only
+free up storage, the recording stays on the PC.
+
+*Disconnect* ends the syncing; both devices keep what they have.
+
 ## Second device and handover
 
 <img src="bilder/en/zusatzfunktionen.png" width="240" align="right" alt="Extras">
@@ -307,6 +340,7 @@ than 30 days. The details and proof of delivery are kept.
   not sent are gone.** So send them soon.
 - By itself the app only fetches small files to look for updates, speech models and dictionaries. None of your data is sent. You can
   set the update check to *Manually only*.
+- If you have connected a PC, patient names and details are sent there too, encrypted.
 - Please clarify for your practice whether and with whom you may share patient data, for example with an external typing service.
 
 <br clear="all">
@@ -321,6 +355,7 @@ than 30 days. The details and proof of delivery are kept.
 | Recipient cannot open the Word or ZIP file | The password is in the email destination. On Windows the ZIP usually needs 7-Zip. |
 | No switch for the text in the dictation | Turn on *Settings → Speech recognition*. |
 | Text recognition is very slow | Choose a smaller or faster model, or use a [second device](#second-device-and-handover). |
+| Dictations do not reach the PC | Are both on the same Wi-Fi, and is VoxMed open on the PC? *Settings → Connect to PC* shows the status. |
 | Model does not download | Models only download over Wi-Fi. If it fails, a window explains why. |
 | Text is missing at the end | You kept recording after recognition: add it with ✨. |
 | Update cannot be installed | Allow "Install unknown apps" for VoxMed in the Android settings. |

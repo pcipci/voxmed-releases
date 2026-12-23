@@ -6,7 +6,7 @@ An Android app for dictating medical letters and findings: record, edit, and sen
 If you like, it turns dictations into text **right on the phone**. No cloud, no analytics, no ads.
 
 **[⬇ Download VoxMed (APK)](https://github.com/pcipci/voxmed-releases/releases/download/neueste/VoxMed.apk)**
-· **[User manual](MANUAL.md)**
+· **[User manual](MANUAL.md)** · [Windows manual](MANUAL-PC.md)
 
 | Simple view | Pro view | Checking text | Overview |
 | :---: | :---: | :---: | :---: |
@@ -36,6 +36,8 @@ installation yourself. All dictations are kept.
 - **Send** to the practice server (SFTP, FTPS, FTP, WebDAV) or by email, with a queue and automatic retries
 - **Text recognition on the device**, German and English, with your own word list (still being tested)
 - **Check the text** with dictionaries and suggestions, and send it as a password-protected Word file
+- **Text blocks and voice commands** for German dictations, freely configurable (voice commands from the next version on)
+- **Continue on the PC** with VoxMed for Windows, synced over your own Wi-Fi (still being tested, not available for download yet)
 - Use a **second phone** for text recognition and **hand over** dictations to colleagues
 - **Overview, history and log**: what was sent and delivered, and when
 
